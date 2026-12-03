@@ -26,7 +26,7 @@
 需要 **Node.js 18+**。不需要安装任何 npm 依赖。
 
 ```bash
-git clone https://github.com/<your-name>/shicai-hr-workbench.git
+git clone https://github.com/murray114514-lgtm/shicai-hr-workbench.git
 cd shicai-hr-workbench
 node server.js
 ```
