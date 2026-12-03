@@ -1,0 +1,18 @@
+{
+  "name": "拾才 · 私人招聘工作台",
+  "short_name": "拾才",
+  "description": "覆盖招聘全流程的本地私人工作台，数据仅保存在本机。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f1ea",
+  "theme_color": "#17382d",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

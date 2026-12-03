@@ -1,0 +1,13 @@
+{
+  "name": "shicai-private-hr-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "description": "拾才 · 完全本地的私人招聘工作台",
+  "scripts": {
+    "start": "node server.js",
+    "start:no-open": "node server.js --no-open"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

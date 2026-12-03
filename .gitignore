@@ -1,0 +1,12 @@
+data/
+storage/
+storage.config.json
+test-artifacts/
+tools/
+node_modules/
+.env
+.env.*
+*.log
+*.lnk
+.DS_Store
+Thumbs.db

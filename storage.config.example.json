@@ -1,0 +1,4 @@
+{
+  "_comment": "复制本文件为 storage.config.json 后可自定义存储位置。相对路径以项目根目录为基准。",
+  "storageRoot": "D:\\hr"
+}
